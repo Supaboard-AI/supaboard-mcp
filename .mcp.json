@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "supaboard": {
+      "url": "https://prod-api.supaboard.tech/mcp"
+    }
+  }
+}

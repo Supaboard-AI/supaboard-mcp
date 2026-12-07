@@ -1,6 +1,6 @@
 # Supaboard MCP Server
 
-Connect Claude, Cursor, VS Code, Cline or any MCP client to [Supaboard](https://supaboard.ai) and work with your business data from the chat.
+Ask questions of your connected databases, and build dashboards, queries and automations in [Supaboard](https://supaboard.ai) from your AI assistant. Works with Claude, Cursor, VS Code, Cline and any MCP client.
 
 The Supaboard MCP server puts your Supaboard workspace into the conversation. You can:
 
