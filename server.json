@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "ai.supaboard/supaboard",
+  "title": "Supaboard",
+  "description": "Ask questions of your business data, summarise dashboards, and build queries and automations.",
+  "version": "1.0.0",
+  "websiteUrl": "https://supaboard.ai",
+  "repository": {
+    "url": "https://github.com/Supaboard-AI/supaboard-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://prod-api.supaboard.tech/mcp"
+    }
+  ]
+}
