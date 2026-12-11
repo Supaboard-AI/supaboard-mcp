@@ -1,0 +1,210 @@
+{
+  "identifier": "supaboard-ai-supaboard-mcp",
+  "name": "Supaboard",
+  "version": "1.0.0",
+  "description": "Ask your live database questions and build dashboards, queries and automations in Supaboard.",
+  "author": "Supaboard-AI",
+  "authorUrl": "https://github.com/Supaboard-AI",
+  "homepage": "https://supaboard.ai",
+  "cloudEndpoint": "https://prod-api.supaboard.tech/mcp",
+  "tags": [
+    "analytics",
+    "business-intelligence",
+    "sql",
+    "dashboards",
+    "database"
+  ],
+  "tools": [
+    {
+      "name": "supaboard_list_namespaces",
+      "description": "List the namespaces (workspaces) you can access.",
+      "inputSchema": {
+        "type": "object"
+      }
+    },
+    {
+      "name": "supaboard_list_agents",
+      "description": "List the agents in a namespace.",
+      "inputSchema": {
+        "type": "object"
+      }
+    },
+    {
+      "name": "supaboard_get_context",
+      "description": "Show which workspace and agent questions currently run against.",
+      "inputSchema": {
+        "type": "object"
+      }
+    },
+    {
+      "name": "supaboard_set_context",
+      "description": "Switch the workspace and/or agent for later questions.",
+      "inputSchema": {
+        "type": "object"
+      }
+    },
+    {
+      "name": "supaboard_ask_ai",
+      "description": "Answer a question with Supaboard AI over your workspace data (and the web when needed).",
+      "inputSchema": {
+        "type": "object"
+      }
+    },
+    {
+      "name": "supaboard_list_dashboards",
+      "description": "List the dashboards in a workspace, grouped.",
+      "inputSchema": {
+        "type": "object"
+      }
+    },
+    {
+      "name": "supaboard_get_dashboard",
+      "description": "Read a dashboard's widgets and what they currently show, re-queried live.",
+      "inputSchema": {
+        "type": "object"
+      }
+    },
+    {
+      "name": "supaboard_summarize_dashboard",
+      "description": "Summarise a dashboard, or answer one question about it, from live data.",
+      "inputSchema": {
+        "type": "object"
+      }
+    },
+    {
+      "name": "supaboard_summarize_widget",
+      "description": "Summarise one chart, table or KPI from its freshly run query.",
+      "inputSchema": {
+        "type": "object"
+      }
+    },
+    {
+      "name": "supaboard_list_queries",
+      "description": "List or read saved queries, plus the resources and tables you can query.",
+      "inputSchema": {
+        "type": "object"
+      }
+    },
+    {
+      "name": "supaboard_list_automations",
+      "description": "List automations with their status, schedule and last run.",
+      "inputSchema": {
+        "type": "object"
+      }
+    },
+    {
+      "name": "supaboard_get_automation",
+      "description": "Read one automation: its nodes and how they are wired.",
+      "inputSchema": {
+        "type": "object"
+      }
+    },
+    {
+      "name": "supaboard_list_automation_node_types",
+      "description": "List every trigger and action an automation can use, with its fields.",
+      "inputSchema": {
+        "type": "object"
+      }
+    },
+    {
+      "name": "supaboard_view_datasite",
+      "description": "List datasites or open one: build progress, files and a preview link.",
+      "inputSchema": {
+        "type": "object"
+      }
+    },
+    {
+      "name": "supaboard_get_agent",
+      "description": "Read an agent's profile and what it has been taught.",
+      "inputSchema": {
+        "type": "object"
+      }
+    },
+    {
+      "name": "supaboard_generate_dashboard",
+      "description": "Build a full dashboard from one description, queried against real data.",
+      "inputSchema": {
+        "type": "object"
+      }
+    },
+    {
+      "name": "supaboard_write_query",
+      "description": "Write, run and save a new query (SQL, MongoDB or Python) from a description.",
+      "inputSchema": {
+        "type": "object"
+      }
+    },
+    {
+      "name": "supaboard_edit_query",
+      "description": "Change a saved query and re-run it.",
+      "inputSchema": {
+        "type": "object"
+      }
+    },
+    {
+      "name": "supaboard_create_datasite",
+      "description": "Build a datasite (pages, styling, live queries) from one description.",
+      "inputSchema": {
+        "type": "object"
+      }
+    },
+    {
+      "name": "supaboard_update_datasite",
+      "description": "Change a datasite, publish it, or both.",
+      "inputSchema": {
+        "type": "object"
+      }
+    },
+    {
+      "name": "supaboard_create_automation",
+      "description": "Build a draft automation (trigger plus actions) in one call.",
+      "inputSchema": {
+        "type": "object"
+      }
+    },
+    {
+      "name": "supaboard_update_automation",
+      "description": "Rename, reconfigure, rewire or extend an automation.",
+      "inputSchema": {
+        "type": "object"
+      }
+    },
+    {
+      "name": "supaboard_delete_automation",
+      "description": "Permanently delete an automation and its run history.",
+      "inputSchema": {
+        "type": "object"
+      }
+    },
+    {
+      "name": "supaboard_publish_automation",
+      "description": "Publish an automation so it runs on schedule, or unpublish it.",
+      "inputSchema": {
+        "type": "object"
+      }
+    },
+    {
+      "name": "supaboard_test_automation_node",
+      "description": "Run one automation node and show its output.",
+      "inputSchema": {
+        "type": "object"
+      }
+    },
+    {
+      "name": "supaboard_test_automation",
+      "description": "Run the whole automation once now, with real side effects.",
+      "inputSchema": {
+        "type": "object"
+      }
+    },
+    {
+      "name": "supaboard_teach_agent",
+      "description": "Add, change or remove an agent's knowledge, memories, rules or skills.",
+      "inputSchema": {
+        "type": "object"
+      }
+    }
+  ],
+  "prompts": [],
+  "resources": []
+}
