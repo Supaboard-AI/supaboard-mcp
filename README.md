@@ -1,5 +1,7 @@
 # Supaboard MCP Server
 
+[![Supaboard MCP connector](https://glama.ai/mcp/connectors/ai.supaboard/supaboard/badges/score.svg)](https://glama.ai/mcp/connectors/ai.supaboard/supaboard)
+
 Ask questions of your connected databases, and build dashboards, queries and automations in [Supaboard](https://supaboard.ai) from your AI assistant. Works with Claude, Cursor, VS Code, Cline and any MCP client.
 
 The Supaboard MCP server puts your Supaboard workspace into the conversation. You can:
@@ -153,7 +155,7 @@ Tools that delete, publish or send ask for confirmation before they act. In Chat
 
 ## Support
 
-Questions or problems: open an issue in this repository, or see [supaboard.ai](https://supaboard.ai).
+Questions or problems: open an issue in this repository, or see [supaboard.ai](https://supaboard.ai). To report a security vulnerability, don't open a public issue: follow [SECURITY.md](SECURITY.md).
 
 ## License
 
