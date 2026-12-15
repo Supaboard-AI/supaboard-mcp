@@ -1,0 +1,13 @@
+{
+  "name": "supaboard",
+  "description": "Ask your live database questions and build dashboards, queries and automations in Supaboard.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Supaboard"
+  },
+  "homepage": "https://supaboard.ai",
+  "repository": "https://github.com/Supaboard-AI/supaboard-mcp",
+  "license": "MIT",
+  "keywords": ["analytics", "business-intelligence", "sql", "dashboards", "database"],
+  "logo": "logo.png"
+}
