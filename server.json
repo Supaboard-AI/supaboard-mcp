@@ -3,7 +3,7 @@
   "name": "ai.supaboard/supaboard",
   "title": "Supaboard",
   "description": "Ask your live database questions and build dashboards, queries and automations in Supaboard.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://supaboard.ai",
   "repository": {
     "url": "https://github.com/Supaboard-AI/supaboard-mcp",
